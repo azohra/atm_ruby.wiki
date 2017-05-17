@@ -1,5 +1,4 @@
-### Resources
-
+### Documentation
 * [Intro](https://github.com/automation-wizards/tmj_ruby/wiki)
 * [Instalation And Configuration](https://github.com/automation-wizards/tmj_ruby/wiki/Installation-And-Configuration)
 * Test Plan
