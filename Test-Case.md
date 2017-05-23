@@ -8,7 +8,8 @@ TODO: add the hash
 ### Example
 ```ruby
 client = TMJ::Client.new
-client.TestCase.create({ "projectKey": 'JQA', "name": 'Ensure the axial-flow pump is enabled' })
+client.TestCase.create({ "projectKey": 'JQA', 
+                         "name": 'Ensure the axial-flow pump is enabled' })
 ```
 
 ## Update
