@@ -1,9 +1,8 @@
 ## Create
 Create a new test run.
+
 Full hash
-```ruby
-TODO: add hash
-```
+TODO:
 #### Example
 ```ruby
 client = TMJ::Client.new
@@ -29,9 +28,23 @@ client = TMJ::Client.new
 client.TestRun.search('projectKey = "JQA"')
 ```
 ## Create New Test Run Result
+Full hash for test data:
+```ruby
+{
+status: '',
+environment: '',
+comment: '',
+username: '',
+execution_time: '',
+execution_date: '',
+script_results: ''
+}
+```
+
 #### Example
 ```ruby
-TODO: 
+client = TMJ::Client.new
+client.TestRun.create_new_test_run_result('QQ-R123', 'QQ-T123', test_data)
 ```
 ## Update Last Test Run Result
 #### Example
